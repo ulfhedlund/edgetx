@@ -288,36 +288,36 @@
         <translation>GAS</translation>
     </message>
     <message>
-        <location filename="../firmwares/boardjson.cpp" line="1114"/>
-        <location filename="../firmwares/boardjson.cpp" line="1120"/>
-        <location filename="../firmwares/boardjson.cpp" line="1129"/>
-        <location filename="../firmwares/boardjson.cpp" line="1139"/>
+        <location filename="../firmwares/boardjson.cpp" line="1115"/>
+        <location filename="../firmwares/boardjson.cpp" line="1121"/>
+        <location filename="../firmwares/boardjson.cpp" line="1130"/>
+        <location filename="../firmwares/boardjson.cpp" line="1140"/>
         <source>Load Board Hardware Definition</source>
         <translation>Ladda hårdvarudefinitionen</translation>
     </message>
     <message>
-        <location filename="../firmwares/boardjson.cpp" line="1115"/>
+        <location filename="../firmwares/boardjson.cpp" line="1116"/>
         <source>Board: %1
 Error: Unable to load file %2</source>
         <translation>Kort: %1
 Fel: Kan inte ladda fil %2</translation>
     </message>
     <message>
-        <location filename="../firmwares/boardjson.cpp" line="1121"/>
+        <location filename="../firmwares/boardjson.cpp" line="1122"/>
         <source>Board: %1
 Error: Unable to open file %2</source>
         <translation>Kort: %1
 Fel: Kan inte öppna fil %2</translation>
     </message>
     <message>
-        <location filename="../firmwares/boardjson.cpp" line="1130"/>
+        <location filename="../firmwares/boardjson.cpp" line="1131"/>
         <source>Board: %1
 Error: Unable to read file %2</source>
         <translation>Kort: %1
 Fel: Kan inte läsa fil %2</translation>
     </message>
     <message>
-        <location filename="../firmwares/boardjson.cpp" line="1140"/>
+        <location filename="../firmwares/boardjson.cpp" line="1141"/>
         <source>Board: %1
 Error: %2 is not a valid json formatted file.
 Error code: %3
@@ -512,12 +512,12 @@ Felbeskrivning: %4</translation>
         <translation>Brytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/boards.cpp" line="1254"/>
+        <location filename="../firmwares/boards.cpp" line="1259"/>
         <source>Flight</source>
         <translation>Flyg</translation>
     </message>
     <message>
-        <location filename="../firmwares/boards.cpp" line="1254"/>
+        <location filename="../firmwares/boards.cpp" line="1259"/>
         <source>Drive</source>
         <translation>Kör</translation>
     </message>
@@ -4566,443 +4566,448 @@ Are you sure?</source>
 <context>
     <name>GeneralSettings</name>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="336"/>
+        <location filename="../firmwares/generalsettings.cpp" line="338"/>
         <source>Radio Settings</source>
         <translation>Radioinställningar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="338"/>
+        <location filename="../firmwares/generalsettings.cpp" line="340"/>
         <source>Hardware</source>
         <translation>Hårdvara</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="339"/>
+        <location filename="../firmwares/generalsettings.cpp" line="341"/>
         <source>Internal Module</source>
         <translation>Intern modul</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="354"/>
+        <location filename="../firmwares/generalsettings.cpp" line="356"/>
         <source>Axis &amp; Pots</source>
         <translation>Axlar och vred</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="359"/>
+        <location filename="../firmwares/generalsettings.cpp" line="361"/>
         <source>Axis</source>
         <translation>Axlar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="359"/>
+        <location filename="../firmwares/generalsettings.cpp" line="361"/>
         <source>Pot</source>
         <translation>Vred</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="388"/>
+        <location filename="../firmwares/generalsettings.cpp" line="390"/>
         <source>Switches</source>
         <translation>Brytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="393"/>
-        <location filename="../firmwares/generalsettings.cpp" line="405"/>
+        <location filename="../firmwares/generalsettings.cpp" line="395"/>
+        <location filename="../firmwares/generalsettings.cpp" line="407"/>
         <source>Flex Switch</source>
         <translation>Flexbrytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="394"/>
-        <location filename="../firmwares/generalsettings.cpp" line="406"/>
+        <location filename="../firmwares/generalsettings.cpp" line="396"/>
+        <location filename="../firmwares/generalsettings.cpp" line="408"/>
         <source>Function Switch</source>
         <translation>Funktionsbrytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="394"/>
-        <location filename="../firmwares/generalsettings.cpp" line="406"/>
+        <location filename="../firmwares/generalsettings.cpp" line="396"/>
+        <location filename="../firmwares/generalsettings.cpp" line="408"/>
         <source>Switch</source>
         <translation>Brytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="423"/>
-        <location filename="../firmwares/generalsettings.cpp" line="987"/>
+        <location filename="../firmwares/generalsettings.cpp" line="425"/>
+        <location filename="../firmwares/generalsettings.cpp" line="994"/>
         <source>None</source>
         <translation>Ingen</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="447"/>
+        <location filename="../firmwares/generalsettings.cpp" line="449"/>
         <source>Backlight Source</source>
         <translation>Källs för bakgrundsbelysning</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="449"/>
+        <location filename="../firmwares/generalsettings.cpp" line="451"/>
         <source>Volume Source</source>
         <translation>Källa för ljud</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="483"/>
+        <location filename="../firmwares/generalsettings.cpp" line="485"/>
         <source>Internal</source>
         <translation>Intern</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="485"/>
+        <location filename="../firmwares/generalsettings.cpp" line="487"/>
         <source>Ask</source>
         <translation>Fråga</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="487"/>
+        <location filename="../firmwares/generalsettings.cpp" line="489"/>
         <source>Per model</source>
         <translation>Per modell</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="490"/>
+        <location filename="../firmwares/generalsettings.cpp" line="492"/>
         <source>Internal + External</source>
         <translation>Intern + Extern</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="490"/>
+        <location filename="../firmwares/generalsettings.cpp" line="492"/>
         <source>External</source>
         <translation>Extern</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="503"/>
-        <location filename="../firmwares/generalsettings.cpp" line="519"/>
-        <location filename="../firmwares/generalsettings.cpp" line="954"/>
+        <location filename="../firmwares/generalsettings.cpp" line="505"/>
+        <location filename="../firmwares/generalsettings.cpp" line="521"/>
+        <location filename="../firmwares/generalsettings.cpp" line="961"/>
         <source>OFF</source>
         <translation>AV</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="506"/>
+        <location filename="../firmwares/generalsettings.cpp" line="508"/>
         <source>Enabled</source>
         <translation>Aktiv</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="506"/>
+        <location filename="../firmwares/generalsettings.cpp" line="508"/>
         <source>Telemetry</source>
         <translation>Telemetri</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="508"/>
+        <location filename="../firmwares/generalsettings.cpp" line="510"/>
         <source>Trainer</source>
         <translation>Lärare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="521"/>
+        <location filename="../firmwares/generalsettings.cpp" line="523"/>
         <source>Telemetry Mirror</source>
         <translation>Speglad telemetri</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="523"/>
+        <location filename="../firmwares/generalsettings.cpp" line="525"/>
         <source>Telemetry In</source>
         <translation>Telemetri in</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="525"/>
+        <location filename="../firmwares/generalsettings.cpp" line="527"/>
+        <source>SBUS Trainer Inverted</source>
+        <translation>SBUS Lärare inverterad</translation>
+    </message>
+    <message>
+        <location filename="../firmwares/generalsettings.cpp" line="529"/>
         <source>SBUS Trainer</source>
         <translation>SBUS Lärare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="527"/>
+        <location filename="../firmwares/generalsettings.cpp" line="531"/>
         <source>LUA</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="529"/>
+        <location filename="../firmwares/generalsettings.cpp" line="533"/>
         <source>CLI</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="531"/>
+        <location filename="../firmwares/generalsettings.cpp" line="535"/>
         <source>GPS</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="533"/>
+        <location filename="../firmwares/generalsettings.cpp" line="537"/>
         <source>Debug</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="570"/>
+        <location filename="../firmwares/generalsettings.cpp" line="574"/>
         <source>mA</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="669"/>
+        <location filename="../firmwares/generalsettings.cpp" line="676"/>
         <source>Normal</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="671"/>
+        <location filename="../firmwares/generalsettings.cpp" line="678"/>
         <source>OneBit</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="717"/>
+        <location filename="../firmwares/generalsettings.cpp" line="724"/>
         <source>Trims only</source>
         <translation>Endast trimm</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="719"/>
+        <location filename="../firmwares/generalsettings.cpp" line="726"/>
         <source>Keys only</source>
         <translation>Endast knapp</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="721"/>
+        <location filename="../firmwares/generalsettings.cpp" line="728"/>
         <source>Switchable</source>
         <translation>Ändringsbar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="723"/>
+        <location filename="../firmwares/generalsettings.cpp" line="730"/>
         <source>Global</source>
         <translation>Global</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="857"/>
+        <location filename="../firmwares/generalsettings.cpp" line="864"/>
         <source>Mode 1 (RUD ELE THR AIL)</source>
         <translation>Mode 1 (ROD HÖJ GAS SKE)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="859"/>
+        <location filename="../firmwares/generalsettings.cpp" line="866"/>
         <source>Mode 2 (RUD THR ELE AIL)</source>
         <translation>Mode 2 (ROD GAS HÖJ SKE)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="861"/>
+        <location filename="../firmwares/generalsettings.cpp" line="868"/>
         <source>Mode 3 (AIL ELE THR RUD)</source>
         <translation>Mode 3 (SKE HÖJ GAS ROD)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="863"/>
+        <location filename="../firmwares/generalsettings.cpp" line="870"/>
         <source>Mode 4 (AIL THR ELE RUD)</source>
         <translation>Mode 4 (SKE GAS HÖJ ROD)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="956"/>
+        <location filename="../firmwares/generalsettings.cpp" line="963"/>
         <source>Keys</source>
         <translation>Knappar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="958"/>
+        <location filename="../firmwares/generalsettings.cpp" line="965"/>
         <source>Controls</source>
         <translation>Kontroller</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="960"/>
+        <location filename="../firmwares/generalsettings.cpp" line="967"/>
         <source>Keys + Controls</source>
         <translation>Knappar + Kontroller</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="962"/>
+        <location filename="../firmwares/generalsettings.cpp" line="969"/>
         <source>ON</source>
         <translation>PÅ</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="989"/>
+        <location filename="../firmwares/generalsettings.cpp" line="996"/>
         <source>Open Quick Menu</source>
         <translation>Öppna snabbmeny</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="991"/>
+        <location filename="../firmwares/generalsettings.cpp" line="998"/>
         <source>MANAGE MODELS</source>
         <translation>HANTERA MODELLER</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="994"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1001"/>
         <source>Model Setup - Model Settings</source>
         <translation>Modellinställning - Modellinställningar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="996"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1003"/>
         <source>Model Setup - Flight Modes</source>
         <translation>Modellinställning - Flyglägen</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="998"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1005"/>
         <source>Model Setup - Inputs</source>
         <translation>Modellinställning - Input</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1000"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1007"/>
         <source>Model Setup - Mixes</source>
         <translation>Modellinställning - Mixar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1002"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1009"/>
         <source>Model Setup - Outputs</source>
         <translation>Modellinställning - Output</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1004"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1011"/>
         <source>Model Setup - Curves</source>
         <translation>Modellinställning - Kurvor</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1006"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1013"/>
         <source>Model Setup - Global Variables</source>
         <translation>Modellinställning - Globala variabler</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1008"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1015"/>
         <source>Model Setup - Logical Switches</source>
         <translation>Modellinställning - Logiska brytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1010"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1017"/>
         <source>Model Setup - Special Functions</source>
         <translation>Modellinställning - Specialfunktioner</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1012"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1019"/>
         <source>Model Setup - Mixer Scripts</source>
         <translation>Modellinställning - Mixerskript</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1014"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1021"/>
         <source>Model Setup - Telemetry</source>
         <translation>Modellinställning - Telemetri</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1016"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1023"/>
         <source>Model Setup - Notes</source>
         <translation>Modellinställning - Anteckningar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1019"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1026"/>
         <source>Radio Setup - Radio Settings</source>
         <translation>Radioinställning - Radioinställningar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1021"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1028"/>
         <source>Radio Setup - Global Functions</source>
         <translation>Radioinställning - Globala funktioner</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1023"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1030"/>
         <source>Radio Setup - Trainer</source>
         <translation>Radioinställning - Lärare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1025"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1032"/>
         <source>Radio Setup - Hardware</source>
         <translation>Radioinställning - Hårdvara</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1027"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1034"/>
         <source>Radio Setup - About EdgeTX</source>
         <translation>Radioinställning - Om EdgeTX</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1030"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1037"/>
         <source>UI Setup - Themes</source>
         <translation>UI-inställningar - Teman</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1032"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1039"/>
         <source>UI Setup - Top Bar</source>
         <translation>UI-inställningar - Toppmeny</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1034"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1041"/>
         <source>UI Setup - Current Screen</source>
         <translation>UI-inställningar - Nuvarande skärm</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1034"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1041"/>
         <source>UI Setup - Screen 1</source>
         <translation>UI-inställningar - Skärm 1</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1036"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1043"/>
         <source>UI Setup - Screen 2</source>
         <translation>UI-inställningar - Skärm 2</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1038"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1045"/>
         <source>UI Setup - Screen 3</source>
         <translation>UI-inställningar - Skärm 3</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1040"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1047"/>
         <source>UI Setup - Screen 4</source>
         <translation>UI-inställningar - Skärm 4</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1042"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1049"/>
         <source>UI Setup - Screen 5</source>
         <translation>UI-inställningar - Skärm 5</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1044"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1051"/>
         <source>UI Setup - Screen 6</source>
         <translation>UI-inställningar - Skärm 6</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1046"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1053"/>
         <source>UI Setup - Screen 7</source>
         <translation>UI-inställningar - Skärm 7</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1048"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1055"/>
         <source>UI Setup - Screen 8</source>
         <translation>UI-inställningar - Skärm 8</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1050"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1057"/>
         <source>UI Setup - Screen 9</source>
         <translation>UI-inställningar - Skärm 9</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1052"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1059"/>
         <source>UI Setup - Screen 10</source>
         <translation>UI-inställningar - Skärm 10</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1054"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1061"/>
         <source>UI Setup - Add Screen</source>
         <translation>UI-inställningar - Lägg till skärm</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1057"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1064"/>
         <source>Tools - Apps</source>
         <translation>Verktyg - Appar</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1059"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1066"/>
         <source>Tools - Storage</source>
         <translation>Verktyg - Lagring</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1061"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1068"/>
         <source>Tools - Flight Reset</source>
         <translation>Verktyg -  Återställ session</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1063"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1070"/>
         <source>Tools - Channel Monitor</source>
         <translation>Verktyg - Kanalöversikt</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1065"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1072"/>
         <source>Tools - Logical Switch Monitor</source>
         <translation>Verktyg - Granska logiska brytare</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1067"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1074"/>
         <source>Tools - Statistics</source>
         <translation>Verktyg - Statistik</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1069"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1076"/>
         <source>Tools - Debug</source>
         <translation>Verktyg - Debugga</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="1072"/>
+        <location filename="../firmwares/generalsettings.cpp" line="1079"/>
         <source>App</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="535"/>
+        <location filename="../firmwares/generalsettings.cpp" line="539"/>
         <source>SpaceMouse</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="537"/>
+        <location filename="../firmwares/generalsettings.cpp" line="541"/>
         <source>External module</source>
         <translation>Extern modul</translation>
     </message>
@@ -5886,7 +5891,7 @@ Acceptabla värden är 3 - 12 volt</translation>
         <source>If you enable FAI, only RSSI and RxBt sensors will keep working.
 This function cannot be disabled by the radio.
 Are you sure ?</source>
-        <translation type="unfinished">Om du aktiverar FAI kommer endast RSSI och RxBt-sensorerna att fungera. 
+        <translation>Om du aktiverar FAI kommer endast RSSI och RxBt-sensorerna att fungera. 
 Detta går inte att ändra från radion.
 Är du säker?</translation>
     </message>
@@ -9043,70 +9048,70 @@ p, li { white-space: pre-wrap; }
         <translation>Lärare/CRSF</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1961"/>
+        <location filename="../firmwares/modeldata.cpp" line="1963"/>
         <source>NONE</source>
         <translation>INGEN</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1963"/>
+        <location filename="../firmwares/modeldata.cpp" line="1965"/>
         <source>TOGGLE</source>
         <translation>SKIFTA</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1965"/>
+        <location filename="../firmwares/modeldata.cpp" line="1967"/>
         <source>2POS</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1967"/>
+        <location filename="../firmwares/modeldata.cpp" line="1969"/>
         <source>Global</source>
         <translation>Global</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1992"/>
+        <location filename="../firmwares/modeldata.cpp" line="1994"/>
         <source>SW</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1994"/>
-        <location filename="../firmwares/modeldata.cpp" line="2128"/>
+        <location filename="../firmwares/modeldata.cpp" line="1996"/>
+        <location filename="../firmwares/modeldata.cpp" line="2130"/>
         <source>Off</source>
         <translation>Av</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2005"/>
+        <location filename="../firmwares/modeldata.cpp" line="2007"/>
         <source>---</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2007"/>
+        <location filename="../firmwares/modeldata.cpp" line="2009"/>
         <source>Group </source>
         <translation>Grupp </translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2130"/>
+        <location filename="../firmwares/modeldata.cpp" line="2132"/>
         <source>On</source>
         <translation>På</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2189"/>
+        <location filename="../firmwares/modeldata.cpp" line="2191"/>
         <source>Error - Input %1 Line %2 %3</source>
         <translation>Fel - Input %1 rad %2 %3</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2189"/>
-        <location filename="../firmwares/modeldata.cpp" line="2194"/>
+        <location filename="../firmwares/modeldata.cpp" line="2191"/>
+        <location filename="../firmwares/modeldata.cpp" line="2196"/>
         <source>has no source</source>
         <translation>saknar källa</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="2194"/>
+        <location filename="../firmwares/modeldata.cpp" line="2196"/>
         <source>Error - Mix %1 Line %2 %3</source>
         <translation>Fel - Mix %1 rad %2 %3</translation>
     </message>
     <message>
-        <location filename="../firmwares/modeldata.cpp" line="1990"/>
-        <location filename="../firmwares/modeldata.cpp" line="2132"/>
+        <location filename="../firmwares/modeldata.cpp" line="1992"/>
+        <location filename="../firmwares/modeldata.cpp" line="2134"/>
         <source>Restore</source>
         <translation>Återställ</translation>
     </message>
@@ -16428,22 +16433,22 @@ Tidsstämpel</translation>
 <context>
     <name>TrainerMix</name>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="803"/>
+        <location filename="../firmwares/generalsettings.cpp" line="810"/>
         <source>OFF</source>
         <translation>AV</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="805"/>
+        <location filename="../firmwares/generalsettings.cpp" line="812"/>
         <source>+= (Sum)</source>
         <translation>+= (Summera)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="807"/>
+        <location filename="../firmwares/generalsettings.cpp" line="814"/>
         <source>:= (Replace)</source>
         <translation>:= (Ersätt)</translation>
     </message>
     <message>
-        <location filename="../firmwares/generalsettings.cpp" line="816"/>
+        <location filename="../firmwares/generalsettings.cpp" line="823"/>
         <source>CH%1</source>
         <translation>KN%1</translation>
     </message>
@@ -18355,7 +18360,7 @@ Bearbeta nu?</translation>
 <context>
     <name>YamlGeneralSettings</name>
     <message>
-        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="472"/>
+        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="473"/>
         <source>Warning: File version %1 is not supported by Companion %2!
 
 Model and radio settings may be corrupted if you continue.</source>
@@ -18364,12 +18369,12 @@ Model and radio settings may be corrupted if you continue.</source>
 Modell- och radioinställningar kan bli korrupta om du fortsätter.</translation>
     </message>
     <message>
-        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="475"/>
+        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="476"/>
         <source>Read Radio Settings</source>
         <translation>Läs radioinställningar</translation>
     </message>
     <message>
-        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="513"/>
+        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="514"/>
         <source>Warning: Radio settings file is missing the board entry!
 
 Current firmware profile board will be used.
@@ -18382,7 +18387,7 @@ Radiotyp för nuvarande profil kommer användas.
 Vill du fortsätta?</translation>
     </message>
     <message>
-        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="524"/>
+        <location filename="../firmwares/edgetx/yaml_generalsettings.cpp" line="525"/>
         <source>Settings file board (%1) does not match current profile board (%2).
 
 Do you wish to continue?</source>
